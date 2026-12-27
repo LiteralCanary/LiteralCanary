@@ -1,12 +1,12 @@
 <!-- Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Your%20Name&fontSize=50&fontAlignY=35&animation=twinkling&desc=Software%20Developer%20%7C%20Problem%20Solver%20%7C%20Tech%20Enthusiast&descAlignY=58" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=LiteralCanary&fontSize=50&fontAlignY=35&animation=twinkling&desc=Developer%20%7C%20Dashboard%20Person%20%7C%20Tech%20haver&descAlignY=58" width="100%"/>
 </div>
 
 <!-- Typing Subtitle -->
 <div align="center">
   <a href="https://github.com/Literalcanary">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+scalable+web+apps;Exploring+open-source+%26+AI;Always+learning+something+new" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+stuff+;Exploring+open-source+%26+AI;Highly+Caffeinated" alt="Typing SVG" />
   </a>
 </div>
 
